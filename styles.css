@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.post{
+    width: 450px;
+    background-color: white;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.post-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+}
+
+
+.post-user{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.post-img img{
+    width: 100%;
+}
+
+.post-icon{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+}
+
+.left-icon{
+    display: flex;
+    gap: 10px;
+}
+
+.post-info{
+    padding: 12px;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.likes {
+    margin-bottom: 10px;
+}
